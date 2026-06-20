@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Especialistas en Riesgos por Sector - Anshin</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary-fixed": "#d6e3ff",
+                        "primary": "#002045",
+                        "surface-tint": "#455f88",
+                        "on-tertiary": "#ffffff",
+                        "tertiary-container": "#003f25",
+                        "on-secondary-fixed-variant": "#5d4200",
+                        "secondary-container": "#fdc34d",
+                        "on-secondary": "#ffffff",
+                        "on-background": "#181c1e",
+                        "surface-container-highest": "#e0e3e5",
+                        "outline-variant": "#c4c6cf",
+                        "on-tertiary-fixed": "#002111",
+                        "on-error": "#ffffff",
+                        "surface-container-low": "#f1f4f6",
+                        "inverse-on-surface": "#eef1f3",
+                        "on-tertiary-fixed-variant": "#005231",
+                        "primary-container": "#1a365d",
+                        "inverse-surface": "#2d3133",
+                        "background": "#f7fafc",
+                        "surface-bright": "#f7fafc",
+                        "on-error-container": "#93000a",
+                        "error": "#ba1a1a",
+                        "surface": "#f7fafc",
+                        "on-primary-fixed-variant": "#2d476f",
+                        "on-secondary-fixed": "#271900",
+                        "on-surface": "#181c1e",
+                        "on-tertiary-container": "#5caf81",
+                        "on-primary-fixed": "#001b3c",
+                        "secondary-fixed-dim": "#f7bd48",
+                        "secondary": "#7b5800",
+                        "outline": "#74777f",
+                        "on-secondary-container": "#715000",
+                        "tertiary": "#002715",
+                        "surface-dim": "#d7dadc",
+                        "surface-container-high": "#e5e9eb",
+                        "error-container": "#ffdad6",
+                        "primary-fixed-dim": "#adc7f7",
+                        "inverse-primary": "#adc7f7",
+                        "surface-container": "#ebeef0",
+                        "surface-container-lowest": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "on-primary-container": "#86a0cd",
+                        "secondary-fixed": "#ffdea6",
+                        "tertiary-fixed": "#9ff5c1",
+                        "tertiary-fixed-dim": "#83d8a6",
+                        "surface-variant": "#e0e3e5",
+                        "on-surface-variant": "#43474e"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "sm": "12px",
+                        "lg": "48px",
+                        "base": "8px",
+                        "xl": "80px",
+                        "md": "24px",
+                        "margin-mobile": "16px",
+                        "gutter": "24px",
+                        "xs": "4px",
+                        "margin-desktop": "64px"
+                    },
+                    "fontFamily": {
+                        "headline-lg-mobile": ["Inter"],
+                        "headline-xl": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "headline-lg": ["Inter"],
+                        "headline-md": ["Inter"],
+                        "body-md": ["Inter"],
+                        "label-sm": ["Inter"],
+                        "label-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "headline-lg-mobile": ["28px", { "lineHeight": "36px", "fontWeight": "700" }],
+                        "headline-xl": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "label-sm": ["12px", { "lineHeight": "16px", "fontWeight": "500" }],
+                        "label-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .ambient-shadow {
+            box-shadow: 0 4px 20px rgba(26, 54, 93, 0.06);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md antialiased pt-20 pb-20 md:pb-0">
+<nav class="bg-surface-container-lowest fixed top-0 w-full z-50 border-b border-outline-variant shadow-sm hidden md:block">
+<div class="flex justify-between items-center h-20 px-margin-desktop max-w-7xl mx-auto">
+<a href="index.html" class="font-headline-md text-headline-md font-bold text-primary">Anshin</a>
+<ul class="flex gap-gutter items-center">
+<li><a class="text-on-surface-variant font-label-md text-label-md hover:text-primary transition-colors duration-200" href="index.html#personas">Personas</a></li><li><a class="text-on-surface-variant font-label-md text-label-md hover:text-primary transition-colors duration-200" href="index.html#empresas">Empresas</a></li><li><a class="text-primary border-b-2 border-primary pb-1 font-label-md text-label-md" href="sectores.html">Sectores</a></li><li><a class="text-on-surface-variant font-label-md text-label-md hover:text-primary transition-colors duration-200" href="soluciones.html">Soluciones</a></li><li><a class="text-on-surface-variant font-label-md text-label-md hover:text-primary transition-colors duration-200" href="index.html">Nosotros</a></li>
+</ul>
+<a href="cotizacion.html" class="bg-primary text-on-primary px-6 py-3 rounded-lg font-label-md text-label-md hover:bg-primary-container transition-colors duration-200">Cotizar Ahora</a>
+</div>
+</nav>
+<!-- Mobile top bar -->
+<nav class="bg-surface-container-lowest fixed top-0 w-full z-50 border-b border-outline-variant shadow-sm flex md:hidden justify-between items-center h-16 px-margin-mobile">
+<a href="index.html" class="font-headline-md text-headline-md font-bold text-primary">Anshin</a>
+<a href="cotizacion.html" class="bg-primary text-on-primary px-4 py-2 rounded-lg font-label-md text-label-md">Cotizar</a>
+</nav>
+<!-- Hero -->
+<section class="px-margin-mobile md:px-margin-desktop py-lg md:py-xl max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-lg items-center">
+<div>
+<h1 class="font-headline-lg-mobile md:font-headline-xl text-headline-lg-mobile md:text-headline-xl text-primary mb-sm">Especialistas en Riesgos por Sector</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Con 50 años de experiencia, entendemos que cada industria enfrenta desafíos únicos. Diseñamos programas de seguros a la medida de la complejidad operativa de tu negocio.</p>
+</div>
+<img class="rounded-xl ambient-shadow w-full h-64 md:h-80 object-cover" src="https://images.unsplash.com/photo-1565514020179-026b5f7a4eb0?auto=format&fit=crop&w=900&q=80" alt="Planta industrial moderna"/>
+</section>
+<!-- Sector Grid -->
+<section class="bg-surface-container-low px-margin-mobile md:px-margin-desktop py-lg md:py-xl">
+<div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-6">
+<div class="bg-surface-container-lowest rounded-xl ambient-shadow p-6 border border-outline-variant/50 hover:-translate-y-1 transition-transform duration-200">
+<div class="w-10 h-10 rounded-full bg-primary-fixed flex items-center justify-center mb-4">
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'wght' 300;">landscape</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-2" style="font-size:20px;">Minería</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">Responsabilidad civil, equipo pesado, interrupción de negocio y remediación ambiental.</p>
+<a href="cotizacion.html" class="font-label-md text-label-md text-primary hover:underline">Cotiza para Minería &rarr;</a>
+</div><div class="bg-surface-container-lowest rounded-xl ambient-shadow p-6 border border-outline-variant/50 hover:-translate-y-1 transition-transform duration-200">
+<div class="w-10 h-10 rounded-full bg-primary-fixed flex items-center justify-center mb-4">
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'wght' 300;">build</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-2" style="font-size:20px;">Construcción</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">Todo riesgo contratista (CAR), montaje (EAR), fianzas y responsabilidad civil cruzada.</p>
+<a href="cotizacion.html" class="font-label-md text-label-md text-primary hover:underline">Cotiza para Construcción &rarr;</a>
+</div><div class="bg-surface-container-lowest rounded-xl ambient-shadow p-6 border border-outline-variant/50 hover:-translate-y-1 transition-transform duration-200">
+<div class="w-10 h-10 rounded-full bg-primary-fixed flex items-center justify-center mb-4">
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'wght' 300;">storefront</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-2" style="font-size:20px;">Retail</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">Incendio, robo, responsabilidad civil predial y lucro cesante por paralización.</p>
+<a href="cotizacion.html" class="font-label-md text-label-md text-primary hover:underline">Cotiza para Retail &rarr;</a>
+</div><div class="bg-surface-container-lowest rounded-xl ambient-shadow p-6 border border-outline-variant/50 hover:-translate-y-1 transition-transform duration-200">
+<div class="w-10 h-10 rounded-full bg-primary-fixed flex items-center justify-center mb-4">
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'wght' 300;">local_shipping</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-2" style="font-size:20px;">Transporte</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">Flotas vehiculares, carga en tránsito (nacional e internacional) y responsabilidad civil extracontractual.</p>
+<a href="cotizacion.html" class="font-label-md text-label-md text-primary hover:underline">Cotiza para Transporte &rarr;</a>
+</div><div class="bg-surface-container-lowest rounded-xl ambient-shadow p-6 border border-outline-variant/50 hover:-translate-y-1 transition-transform duration-200">
+<div class="w-10 h-10 rounded-full bg-primary-fixed flex items-center justify-center mb-4">
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'wght' 300;">school</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-2" style="font-size:20px;">Educación</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">Accidentes estudiantiles, responsabilidad civil educacional y multirriesgo institucional.</p>
+<a href="cotizacion.html" class="font-label-md text-label-md text-primary hover:underline">Cotiza para Educación &rarr;</a>
+</div><div class="bg-surface-container-lowest rounded-xl ambient-shadow p-6 border border-outline-variant/50 hover:-translate-y-1 transition-transform duration-200">
+<div class="w-10 h-10 rounded-full bg-primary-fixed flex items-center justify-center mb-4">
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'wght' 300;">medical_services</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-2" style="font-size:20px;">Salud</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">Responsabilidad civil médica (malpraxis), equipos electrónicos especializados y EPS.</p>
+<a href="cotizacion.html" class="font-label-md text-label-md text-primary hover:underline">Cotiza para Salud &rarr;</a>
+</div><div class="bg-surface-container-lowest rounded-xl ambient-shadow p-6 border border-outline-variant/50 hover:-translate-y-1 transition-transform duration-200">
+<div class="w-10 h-10 rounded-full bg-primary-fixed flex items-center justify-center mb-4">
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'wght' 300;">agriculture</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-2" style="font-size:20px;">Agronegocios</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">Seguros paramétricos, maquinaria agrícola, instalaciones agroindustriales y carga de exportación.</p>
+<a href="cotizacion.html" class="font-label-md text-label-md text-primary hover:underline">Cotiza para Agronegocios &rarr;</a>
+</div><div class="bg-surface-container-lowest rounded-xl ambient-shadow p-6 border border-outline-variant/50 hover:-translate-y-1 transition-transform duration-200">
+<div class="w-10 h-10 rounded-full bg-primary-fixed flex items-center justify-center mb-4">
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'wght' 300;">precision_manufacturing</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-2" style="font-size:20px;">Manufactura</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">Rotura de maquinaria, responsabilidad civil de productos y riesgos patrimoniales industriales.</p>
+<a href="cotizacion.html" class="font-label-md text-label-md text-primary hover:underline">Cotiza para Manufactura &rarr;</a>
+</div><div class="bg-surface-container-lowest rounded-xl ambient-shadow p-6 border border-outline-variant/50 hover:-translate-y-1 transition-transform duration-200">
+<div class="w-10 h-10 rounded-full bg-primary-fixed flex items-center justify-center mb-4">
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'wght' 300;">anchor</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-2" style="font-size:20px;">Pesca</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">Cascos pesqueros (P&I), plantas de procesamiento e inventarios refrigerados.</p>
+<a href="cotizacion.html" class="font-label-md text-label-md text-primary hover:underline">Cotiza para Pesca &rarr;</a>
+</div>
+</div>
+</section>
+<!-- Experiencia -->
+<section class="px-margin-mobile md:px-margin-desktop py-lg md:py-xl max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-lg items-center">
+<div class="relative">
+<img class="rounded-xl ambient-shadow w-full h-80 object-cover" src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=900&q=80" alt="Equipo asesor en sala de reuniones"/>
+<div class="absolute -bottom-6 left-6 bg-surface-container-lowest rounded-lg ambient-shadow px-5 py-3 border border-outline-variant/50 flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary">workspace_premium</span>
+<div>
+<div class="font-headline-md text-headline-md text-primary" style="font-size:18px;">50+</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant">Años de Respaldo</div>
+</div>
+</div>
+</div>
+<div>
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary mb-sm">Nuestra Experiencia</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">En Anshin, hemos acompañado el crecimiento de las empresas más importantes del país, brindando continuidad operativa ante situaciones críticas.</p>
+<ul class="space-y-4">
+<li class="flex gap-3">
+<span class="material-symbols-outlined text-tertiary-container">check_circle</span>
+<div>
+<div class="font-label-md text-label-md text-on-surface">Casos de Éxito en Minería</div>
+<div class="font-body-md text-body-md text-on-surface-variant">Gestión integral de siniestros complejos con recuperación récord para operaciones en tajo abierto.</div>
+</div>
+</li>
+<li class="flex gap-3">
+<span class="material-symbols-outlined text-tertiary-container">check_circle</span>
+<div>
+<div class="font-label-md text-label-md text-on-surface">Respaldo al Retail Nacional</div>
+<div class="font-body-md text-body-md text-on-surface-variant">Estructuración de pólizas multirriesgo que garantizaron la rápida reapertura de cadenas tras eventos climáticos severos.</div>
+</div>
+</li>
+</ul>
+</div>
+</section>
+<!-- CTA banner -->
+<section class="bg-primary px-margin-mobile md:px-margin-desktop py-lg md:py-xl text-center">
+<div class="max-w-3xl mx-auto">
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-primary mb-sm">Protege tu inversión industrial</h2>
+<p class="font-body-md text-body-md text-on-primary/80 mb-8">Un asesor especializado en tu sector está listo para auditar tus riesgos actuales y diseñar un programa de seguros corporativos sin brechas.</p>
+<a href="cotizacion.html" class="inline-block bg-secondary-container text-on-secondary-container font-label-md text-label-md py-3 px-8 rounded-lg shadow-sm hover:opacity-90 transition-opacity">Solicita una Auditoría de Riesgos</a>
+</div>
+</section>
+<footer class="bg-surface-container-low w-full mt-xl">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-desktop py-xl max-w-7xl mx-auto">
+<div>
+<div class="font-headline-md text-headline-md font-bold text-primary mb-4">Anshin</div>
+<p class="font-body-md text-body-md text-on-surface-variant">© 2024 Anshin Corredores de Seguros. 50 años brindando tranquilidad. Registrado en la SBS.</p>
+</div>
+<div>
+<ul class="space-y-2">
+<li><a class="font-body-md text-body-md text-on-surface hover:text-primary underline opacity-80 hover:opacity-100 transition-opacity" href="index.html#personas">Personas</a></li>
+<li><a class="font-body-md text-body-md text-on-surface hover:text-primary underline opacity-80 hover:opacity-100 transition-opacity" href="index.html#empresas">Empresas</a></li>
+<li><a class="font-body-md text-body-md text-on-surface hover:text-primary underline opacity-80 hover:opacity-100 transition-opacity" href="sectores.html">Sectores</a></li>
+</ul>
+</div>
+<div>
+<ul class="space-y-2">
+<li><a class="font-body-md text-body-md text-on-surface hover:text-primary underline opacity-80 hover:opacity-100 transition-opacity" href="index.html">Nosotros</a></li>
+<li><a class="font-body-md text-body-md text-on-surface hover:text-primary underline opacity-80 hover:opacity-100 transition-opacity" href="#">Blog</a></li>
+</ul>
+</div>
+<div>
+<ul class="space-y-2">
+<li><a class="font-body-md text-body-md text-on-surface hover:text-primary underline opacity-80 hover:opacity-100 transition-opacity" href="#">Contacto</a></li>
+<li><a class="font-body-md text-body-md text-on-surface hover:text-primary underline opacity-80 hover:opacity-100 transition-opacity" href="#">Políticas de Privacidad</a></li>
+</ul>
+</div>
+</div>
+</footer>
+<nav class="bg-tertiary fixed bottom-0 w-full z-50 rounded-t-xl md:hidden shadow-lg">
+<div class="flex justify-around items-center py-sm px-margin-mobile">
+<a class="flex flex-col items-center gap-1 text-on-tertiary-fixed opacity-90 hover:bg-tertiary-container p-2 rounded-xl transition-colors" href="#">
+<span class="material-symbols-outlined">chat</span>
+<span class="font-label-sm text-label-sm">WhatsApp</span>
+</a>
+<a class="flex flex-col items-center gap-1 bg-tertiary-container text-on-tertiary-container rounded-full p-2 scale-95 duration-150" href="cotizacion.html">
+<span class="material-symbols-outlined">request_quote</span>
+<span class="font-label-sm text-label-sm">Cotizar</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-on-tertiary-fixed opacity-90 hover:bg-tertiary-container p-2 rounded-xl transition-colors" href="#">
+<span class="material-symbols-outlined">phone</span>
+<span class="font-label-sm text-label-sm">Llamar</span>
+</a>
+</div>
+</nav>
+</body></html>
